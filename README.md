@@ -24,6 +24,19 @@ Restart or rescan the shell if it does not appear immediately:
 omarchy-shell shell rescanPlugins
 ```
 
+## Remove
+
+```bash
+omarchy plugin remove daniel.user-switch --yes
+```
+
+## Dependencies and requirements
+
+- Omarchy Quattro with SDDM and systemd/logind
+- `dbus-send` (normally installed with the system D-Bus tools)
+- The target user must already exist and still authenticates with that user's password
+- No sudo, network access, or external service is used
+
 ## Files
 
 - `manifest.json` — Omarchy plugin manifest
