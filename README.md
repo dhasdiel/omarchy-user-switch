@@ -35,7 +35,7 @@ omarchy plugin remove daniel.user-switch --yes
 - Omarchy Quattro with SDDM and systemd/logind
 - `dbus-send` (normally installed with the system D-Bus tools)
 - The target user must already exist and still authenticates with that user's password
-- No sudo, network access, or external service is used
+- Runs entirely with the calling user's normal permissions; no network access or external service is used
 
 ## Files
 
