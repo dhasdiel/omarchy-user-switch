@@ -1,0 +1,9 @@
+{
+  "tooltip": "Switch user",
+  "panel.title": "Switch user",
+  "panel.body": "Lock this session and open the login screen for %1. This session keeps running in the background.",
+  "panel.switch": "Switch to %1",
+  "panel.switchMissing": "No target user configured",
+  "panel.missingTarget": "Set targetUser on this bar widget before using it.",
+  "panel.cancel": "Cancel"
+}

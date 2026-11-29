@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "daniel.user-switch",
+  "name": "User Switch",
+  "version": "1.0.0",
+  "author": "Daniel",
+  "license": "MIT",
+  "description": "Lock the current session and switch to another local user.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Widget.qml"
+  },
+  "barWidget": {
+    "displayName": "User Switch",
+    "description": "Lock the current session and switch to another local user.",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
